@@ -1,0 +1,189 @@
+:root {
+    --body-color: #acc9e6;
+    --text-color: #000000;
+    --cards-color: #5678bc;
+    --techs-color: #94bfe2;
+    --border-perfil-color: #072275;
+    --shadow-cards-color: #090336;
+    --min-circle-tachs-color: #083448;
+    --bg-image-perfl-color: #3f556f;
+}
+
+body {
+    background-color: var(--body-color);
+    padding: 1.5% 1.5% 0 1.5%;
+    min-height: 100vh;
+}
+
+
+.container-perfil {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cards-color);
+    border-radius: 15px;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 2rem .8rem 2rem .8rem ;
+    box-sizing: border-box;
+    text-align: center;
+    gap: 1.5rem;
+    box-shadow: 2px 2px 2px var(--shadow-cards-color);
+}
+
+.image {
+    width: 90px;
+    height: 90px;
+    border-radius: 100%;
+    background-color: var(--bg-image-perfl-color);
+    border: 2px solid var(--border-perfil-color);
+    overflow: hidden;
+}
+
+.image img {
+    width: 90px;
+    height: 130px;
+    object-fit: cover;
+    object-position: -2rem .0rem;
+}
+
+.texts {
+    display: flex;
+    flex-direction: column;
+    font-weight: 200;
+    font-family: 'Poppins', sans-serif;
+    gap: .2rem;
+}
+
+.texts h1 {
+    font-weight: 700;
+    font-size: 16pt;
+    flex: 1;
+}
+
+.texts h5 {
+    color: azure;
+    font-weight: 500;
+    font-size: 10pt;
+    flex: 1;
+}
+
+.container-info {
+    display: inline-block;
+    padding: 2rem 2rem 2rem 2rem;
+}
+
+.container-info ul {
+    margin: 5px 70px;
+    display: inline-block;
+    flex-direction: column;
+    box-sizing: border-box;
+    gap: 1.5rem;
+    padding: 8% 3% 6% 5%;
+}
+
+.container-info ul li {
+    display: flex;
+    line-height: 0%;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+
+.container-techs {
+    margin: 5px 70px;
+    display: inline-block;
+    flex-direction: column;
+    box-sizing: border-box;
+    gap: 1.5rem;
+    padding: 8% 3% 6% 5%;
+}
+
+.container-techs  h1 {
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 15pt
+}
+
+.container-experience {
+    margin: 5px 70px;
+    display: inline-block;
+    flex-direction: column;
+    box-sizing: border-box;
+    gap: 1.5rem;
+    padding: 8% 3% 6% 5%;
+}
+
+.container-experience ul li {
+    display: flex;
+    line-height: 0%;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+.container-experience span {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+
+.container-education ul li {
+    display: flex;
+    line-height: 0%;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+.container-education h1{
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+.etec {
+    display: flex;
+    line-height: 0%;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+.etec span {
+    display: flex;
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+.pupo {
+    display: flex;
+    line-height: 0%;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+.pupo span {
+    display: flex;
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 15pt;
+}
+
+.meus-projetos {
+    margin: 20px 70px;
+}
+
+   
+
+
